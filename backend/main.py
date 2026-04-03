@@ -28,8 +28,8 @@ app = FastAPI(title="Questify API", version="3.0.0")
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
-        "https://questify-m.web.app",
-        "https://questify-m.firebaseapp.com",
+        "https://questify-c8a0c.web.app",
+        "https://questify-c8a0c.firebaseapp.com",
         "http://localhost:8080",
         "http://localhost:3000",
     ],
