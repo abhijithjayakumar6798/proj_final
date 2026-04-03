@@ -1,0 +1,8 @@
+venv/
+.venv/
+build/
+.dart_tool/
+.idea/
+*.zip
+.DS_Store
+backend/firebase_service_account.json

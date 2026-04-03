@@ -1,0 +1,30 @@
+name: questify
+description: Questify - ADHD Study Assistant powered by CRAG
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_fonts: ^6.2.1
+  flutter_animate: ^4.5.0
+  file_picker: ^8.0.3
+  shared_preferences: ^2.2.3
+  provider: ^6.1.2
+  flutter_markdown: ^0.7.7+1
+  firebase_core: ^2.27.0
+  firebase_auth: ^4.17.0
+  cloud_firestore: ^4.15.0
+  http: ^1.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
